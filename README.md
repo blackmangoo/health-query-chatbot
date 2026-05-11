@@ -151,8 +151,12 @@ docker run -e GROQ_API_KEY=your_key -p 8501:8501 health-chatbot
 | Detailed | - | - | - |
 | Few-Shot | - | - | - |
 
-### Screenshots
-<!-- Add screenshots of your Streamlit chat interface here -->
+### 📸 Screenshots
+
+<p align="center">
+  <img src="assets/ss1.png" width="45%" />
+  <img src="assets/ss2.png" width="45%" />
+</p>
 
 ## ⚠️ Safety Notice
 
